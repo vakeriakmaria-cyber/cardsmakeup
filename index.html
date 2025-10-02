@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty & Fashion Phrases</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+        .card {
+            width: 300px;
+            height: 200px;
+            perspective: 1000px;
+        }
+        .card-inner {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            transform-style: preserve-3d;
+            transition: transform 0.6s;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .card.is-flipped .card-inner {
+            transform: rotateY(180deg);
+        }
+        .card-front, .card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.2em;
+            text-align: center;
+            padding: 20px;
+            box-sizing: border-box;
+            border-radius: 10px;
+        }
+        .card-front {
+            background-color: #FFB6C1;
+            color: white;
+        }
+        .card-back {
+            background-color: #f9f9f9;
+            color: #333;
+            transform: rotateY(180deg);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Туш розмазалась</div>
+            <div class="card-back">my mascara smudged</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Я переборщила із бронзером</div>
+            <div class="card-back">i used too much bronser</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Природний макіяж</div>
+            <div class="card-back">no make-up look</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Криві стрілки</div>
+            <div class="card-back">my eyeliners are uneven</div>
+        </div>
+    </div>
+    
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Треба підправити макіяж</div>
+            <div class="card-back">i need to fix my make-up</div>
+        </div>
+    </div>
+    
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Помада розтікається</div>
+            <div class="card-back">this lipstick runs</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Видно бретельку</div>
+            <div class="card-back">my bra strap is showing</div>
+        </div>
+    </div>
+    
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Видно труси</div>
+            <div class="card-back">my panty line is showing</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Слід від дезодоранта</div>
+            <div class="card-back">deodorant stain</div>
+        </div>
+    </div>
+    
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Порвалися колготки</div>
+            <div class="card-back">my tights ripped</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Застрягла блискавка</div>
+            <div class="card-back">the zipper is stuck</div>
+        </div>
+    </div>
+    
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Стирчить бирка?</div>
+            <div class="card-back">is my tag showing?</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Я забруднила топ</div>
+            <div class="card-back">i've got a stain on my top</div>
+        </div>
+    </div>
+    
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Я хочу манікюр/педикюр</div>
+            <div class="card-back">i want manicure/pedicure</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Тільки підрівняти, будь ласка</div>
+            <div class="card-back">just a trim, please</div>
+        </div>
+    </div>
+    
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Квадратний чи мигдаль?</div>
+            <div class="card-back">square or diamond?</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">На тон світліше/темніше</div>
+            <div class="card-back">one shade lighter/darker</div>
+        </div>
+    </div>
+    
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Була на чистці</div>
+            <div class="card-back">i had a facial</div>
+        </div>
+    </div>
+
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Шкіра лущиться</div>
+            <div class="card-back">my skin is peeling</div>
+        </div>
+    </div>
+    
+    <div class="card" onclick="this.classList.toggle('is-flipped');">
+        <div class="card-inner">
+            <div class="card-front">Мене обсипало</div>
+            <div class="card-back">i broke out with...</div>
+        </di
